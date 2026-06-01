@@ -11,18 +11,15 @@ def main():
             break;
         except ValueError:
             print("Error! Invalid input. Try again.")
-
     while True:
         try:
             number2 = int(input("Enter another number: "))
             break;
         except ValueError:
             print("Error! Invalid input. Try again.")
-
     while op not in ('-','+','*','/'):
         op = str(input("Enter a valid operator (+-*/): "))
         print("Error! Invalid input. Try again.")
-
     print(number1, op, number2, '=', calculate(number1, number2, op))
 
 def calculate(n,m,op):
