@@ -12,3 +12,10 @@ def count_digits(number):
 		remaining_number = remaining_number // 10
 		count += 1
 	return count
+
+def find_proper_divisor(value):
+	divisors = [1]
+	for i in range(2, (value // 2) + 1):
+		if value % i == 0:
+			divisors.append(i)
+	return divisors
