@@ -19,3 +19,21 @@ def find_proper_divisor(value):
 		if value % i == 0:
 			divisors.append(i)
 	return divisors
+
+def is_prime(potentially_prime):
+	for i in range(2, potentially_prime // 2 + 1):
+		if potentially_prime % i == 0:
+			return False
+	return True
+
+def sieve_of_eratosthenes(number):
+	array_of_nums = list(range(2, number))
+	for i in array_of_nums:
+		counter = i + i
+		while counter < number:
+			try:
+				array_of_nums.remove(counter)
+			except ValueError:
+				pass
+			counter += i
+	return array_of_nums
