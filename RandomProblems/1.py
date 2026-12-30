@@ -37,3 +37,15 @@ def sieve_of_eratosthenes(number):
 				pass
 			counter += i
 	return array_of_nums
+
+def find_primes_up_to(value):
+	primes = []
+	for number in range(2, value):
+		if is_prime(number):
+			primes.append(number)
+	return primes
+
+#print(find_primes_up_to(25))
+def print_primes_up_to_using_is_prime(num):
+	for i in range(num):
+		print(find_primes_up_to(i))
